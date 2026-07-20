@@ -2,6 +2,8 @@
 
 Built solo in ~8 hours for Profound's first Marketing Engineering Hackathon (NYC, 2026).
 
+![Split map — absence rate by engine × topic](Screenshot/1.png)
+
 ## The idea
 
 The industry treats AI visibility as one aggregated score. That's a blind spot.
@@ -27,6 +29,8 @@ A multi-step pipeline with three parts:
    (rejects malformed / too-short / empty results) so it never ships generic slop.
 
 It also connects live to the Profound Reports API.
+
+![Action plan — prioritized, ready-to-publish fixes per engine](Screenshot/2.png)
 
 ## Tech stack
 
