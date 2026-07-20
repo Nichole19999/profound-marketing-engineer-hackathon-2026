@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cross-Engine Split</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+  :root{
+    --bg:#fbfbfa; --surface:#ffffff; --surface2:#f4f4f2; --line:#e8e8e4; --line2:#d8d8d2;
+    --ink:#1a1a18; --dim:#6b6b66; --faint:#9a9a94; --accent:#3b5bff; --accentsoft:#eef1ff;
+    --shadow:0 1px 2px rgba(0,0,0,.04),0 4px 16px rgba(0,0,0,.04);
+  }
+  [data-theme="dark"]{
+    --bg:#0c0d0f; --surface:#141619; --surface2:#1b1e22; --line:#262a30; --line2:#343a42;
+    --ink:#f2f3f4; --dim:#9aa0a8; --faint:#646a72; --accent:#7e98ff; --accentsoft:#1a2030;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 20px rgba(0,0,0,.3);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+  .mono{font-family:'IBM Plex Mono',monospace}
+  ::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-thumb{background:var(--line2);border-radius:4px}
+  ::selection{background:var(--accent);color:#fff}
+  @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes pop{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
+  button{font-family:inherit}
+  .pill{transition:all .16s ease}
+  .pill:hover{border-color:var(--line2)}
+  .cell{transition:transform .12s ease}
+  .cell:hover{transform:scale(1.07);z-index:3;position:relative;box-shadow:0 0 0 2px var(--ink)}
+  .gap{transition:border-color .16s,transform .16s,box-shadow .16s}
+  .gap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+  .cp{transition:all .14s}.cp:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+const {useState,useEffect,useMemo}=React;
+const USE_MOCK=false;
+
+const BRAND_COLOR={ChatGPT:"#10a37f",Claude:"#d97757",Gemini:"#4285f4","Google Gemini":"#4285f4",Grok:"#1a1a1a",Perplexity:"#20b8cd","Microsoft Copilot":"#0078d4",DeepSeek:"#4d6bfe",Llama:"#0866ff",OpenAI:"#10a37f",Anthropic:"#d97757"};
+const dot=(name)=>BRAND_COLOR[name]||"#888";
+
+const ENGINES=["Perplexity","Microsoft Copilot","Google AI Overviews","Google AI Mode","ChatGPT","Google Gemini"];
+const TOPICS=["Research","Support","Privacy","Education","Enterprise","Translation","Coding","Math"];
+const COMPS=["Claude","Cursor","Gemini","Intercom","DeepL","Khan Academy","GitHub","SciSpace","Zendesk"];
+const BASE={ChatGPT:40,Claude:30,Gemini:36,Grok:14,Perplexity:55,"Microsoft Copilot":33,DeepSeek:22,Llama:18};
+function mkBrand(name){
+  const lvl=BASE[name]??35;const byp={};
+  ENGINES.forEach((e,i)=>byp[e]={rate:Math.max(8,Math.min(94,Math.round(lvl+(i===0?38:0)-(i===ENGINES.length-1?18:0)+(Math.random()*20-10))))});
+  const sm=[];ENGINES.forEach(e=>TOPICS.forEach(t=>sm.push({platform:e,topic:t,rate:Math.max(0,Math.min(100,Math.round(byp[e].rate+(Math.random()*44-22))))})));
+  const so=Object.entries(byp).sort((a,b)=>b[1].rate-a[1].rate);const worst=so[0],best=so[so.length-1];
+  const results=[];for(let i=0;i<28;i++){const e=ENGINES[Math.floor(Math.random()*ENGINES.length)],t=TOPICS[i%TOPICS.length],c=[...COMPS].sort(()=>Math.random()-.5).slice(0,3);
+    results.push({platform:e,topic:t,rate:byp[e].rate+Math.floor(Math.random()*20),competitors:c,diagnosis:{why_absent:`On ${e}, this query surfaces structured listicles where ${c[0]} dominates; ${name} has no matching asset for it.`,who_won:`${c[0]} — cited from a source ${e} trusts on this topic.`,engine_trait:`${e} favors ${e==='Perplexity'?'structured, heavily-cited answers':'broad synthesized overviews'}.`,remedy:`Publish an ${e}-shaped page answering "${t}" questions for ${name}: open with a one-line direct answer, cite every claim to an authoritative source, and lay it out as a comparison table — the exact format ${e} prefers to surface.`}});}
+  return{brand:name,headline:`${name} is absent in ${worst[1].rate}% of ${worst[0]} answers, but only ${best[1].rate}% on ${best[0]} — a ${(worst[1].rate/Math.max(best[1].rate,1)).toFixed(1)}× split`,total_gaps:Math.round(2000+Math.random()*900),diagnosed:results.length,by_platform:byp,split_map:sm.sort((a,b)=>b.rate-a.rate),results};
+}
+function mockAll(){const b={};["ChatGPT","Claude","Gemini","Perplexity","Microsoft Copilot","Grok","DeepSeek","Llama"].forEach(x=>b[x]=mkBrand(x));return{total_answers:6299,provider:"openai",brands:b};}
+
+function heat(r,dark){const t=Math.max(0,Math.min(1,r/100));
+  // 高级低饱和渐变：青绿(可见) -> 暖灰 -> 砖红(隐形)
+  const light=[[ {h:[230,242,238]},{h:[120,180,160]} ]];
+  const a=dark?[34,44,42]:[224,240,234], b=dark?[120,52,48]:[214,120,108];
+  const R=Math.round(a[0]+(b[0]-a[0])*t),G=Math.round(a[1]+(b[1]-a[1])*t),B=Math.round(a[2]+(b[2]-a[2])*t);
+  return `rgb(${R},${G},${B})`;}
+function txtOn(r,dark){return r>55?(dark?'#fde8e6':'#5a1a16'):(dark?'#cfe8df':'#1c3d34');}
+function useCount(t,ms=900){const[v,s]=useState(0);useEffect(()=>{let raf,st;const tk=x=>{if(!st)st=x;const p=Math.min((x-st)/ms,1);s(Math.round((1-Math.pow(1-p,3))*t));if(p<1)raf=requestAnimationFrame(tk)};raf=requestAnimationFrame(tk);return()=>cancelAnimationFrame(raf)},[t,ms]);return v;}
+
+function Copy({text}){const[done,setDone]=useState(false);
+  return <button className="cp mono" onClick={e=>{e.stopPropagation();navigator.clipboard&&navigator.clipboard.writeText(text);setDone(true);setTimeout(()=>setDone(false),1400);}}
+    style={{fontSize:10.5,padding:'5px 10px',borderRadius:6,border:'1px solid var(--line2)',background:'var(--surface)',color:'var(--ink)',cursor:'pointer'}}>{done?'✓ copied':'copy remedy'}</button>;}
+
+function Gap({r,idx}){const[o,setO]=useState(false);const d=r.diagnosis;const pr=Math.round(r.rate||0);
+  const pri=pr>=70?1:pr>=45?2:3;const pc=pri===1?'var(--accent)':'var(--dim)';
+  return(
+  <div className="gap" style={{background:'var(--surface)',border:'1px solid var(--line)',borderRadius:12,padding:'14px 16px',cursor:'pointer',animation:'rise .35s both',animationDelay:`${Math.min(idx*5,300)}ms`}} onClick={()=>setO(x=>!x)}>
+    <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',gap:10}}>
+      <div style={{display:'flex',alignItems:'center',gap:8}}>
+        <span className="mono" style={{fontSize:10,fontWeight:500,color:pc,border:`1px solid ${pc}`,borderRadius:5,padding:'2px 7px'}}>P{pri}</span>
+        <span style={{fontWeight:600,fontSize:14}}>{r.topic}</span>
+      </div>
+      <span className="mono" style={{fontSize:11,color:'var(--faint)'}}>{pr}% invisible</span>
+    </div>
+    {r.competitors&&r.competitors[0]&&<div style={{fontSize:12,color:'var(--dim)',marginTop:6}}>losing to <b style={{color:'var(--ink)',fontWeight:500}}>{r.competitors.slice(0,2).join(', ')}</b></div>}
+    {o&&<div style={{marginTop:12,paddingTop:12,borderTop:'1px solid var(--line)',fontSize:13,lineHeight:1.65,color:'var(--ink)',animation:'pop .2s'}}>
+      <p style={{color:'var(--dim)'}}><b style={{color:'var(--ink)'}}>Why you're invisible here:</b> {d.why_absent}</p>
+      <p style={{marginTop:8,color:'var(--dim)'}}><b style={{color:'var(--ink)'}}>Who's winning instead:</b> {d.who_won}</p>
+      <div style={{marginTop:12,background:'var(--accentsoft)',borderRadius:9,padding:'12px 14px'}}>
+        <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',marginBottom:8}}>
+          <span style={{fontWeight:600,fontSize:12.5,color:'var(--accent)'}}>✍ Ready-to-publish content for {r.platform}</span>
+          <Copy text={d.remedy}/>
+        </div>
+        <p style={{fontSize:13,lineHeight:1.6}}>{d.remedy}</p>
+        <p style={{fontSize:11,color:'var(--dim)',marginTop:9,borderTop:'1px dashed var(--line2)',paddingTop:8}}>→ Where to use it: publish as an FAQ / comparison page on your site, or seed it on the sources {r.platform} cites most.</p>
+      </div>
+    </div>}
+  </div>);}
+
+function App(){
+  const[all,setAll]=useState(null);const[brand,setBrand]=useState(null);
+  const[engine,setEngine]=useState(null);const[theme,setTheme]=useState('light');
+  useEffect(()=>{document.documentElement.setAttribute('data-theme',theme);},[theme]);
+  useEffect(()=>{(async()=>{let d;if(USE_MOCK)d=mockAll();else{try{d=await(await fetch('all_brands.json')).json();}catch(e){d=mockAll();}}setAll(d);setBrand(Object.keys(d.brands)[0]);})();},[]);
+  const s=all&&brand?all.brands[brand]:null;
+  const dark=theme==='dark';
+  const engines=useMemo(()=>s?Object.keys(s.by_platform).sort((a,b)=>s.by_platform[b].rate-s.by_platform[a].rate):[],[s]);
+  useEffect(()=>{if(engines.length)setEngine(engines[0]);},[brand,engines.length]);
+  const gaps=useCount(s?s.total_gaps:0);
+  if(!all||!s)return<div className="mono" style={{padding:48,color:'var(--dim)'}}>loading…</div>;
+  const topics=[...new Set(s.split_map.map(c=>c.topic))].slice(0,8);
+  const look={};s.split_map.forEach(c=>look[c.platform+'|'+c.topic]=c.rate);
+  const brands=Object.keys(all.brands);
+  const engineGaps=s.results.filter(r=>r.platform===engine).sort((a,b)=>(b.rate||0)-(a.rate||0));
+  return(
+    <div style={{padding:'26px clamp(16px,4vw,46px)',maxWidth:1380,margin:'0 auto'}}>
+      {/* top bar */}
+      <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',gap:16}}>
+        <div>
+          <div className="mono" style={{fontSize:10,letterSpacing:'.32em',color:'var(--accent)',fontWeight:500}}>CROSS-ENGINE VISIBILITY</div>
+          <h1 style={{fontSize:30,fontWeight:800,letterSpacing:'-.025em',marginTop:6,lineHeight:1}}>The Split Report</h1>
+        </div>
+        <button className="pill" onClick={()=>setTheme(dark?'light':'dark')} style={{cursor:'pointer',fontSize:13,padding:'8px 14px',borderRadius:9,border:'1px solid var(--line)',background:'var(--surface)',color:'var(--ink)',display:'flex',gap:7,alignItems:'center'}}>
+          <span>{dark?'☀':'☾'}</span>{dark?'Light':'Dark'}
+        </button>
+      </div>
+
+      {/* brand switcher with color dots */}
+      <div style={{display:'flex',gap:8,flexWrap:'wrap',margin:'22px 0 18px'}}>
+        {brands.map(b=>{const active=b===brand;return(
+          <button key={b} className="pill" onClick={()=>setBrand(b)} style={{cursor:'pointer',fontSize:13,fontWeight:active?600:500,padding:'8px 14px',borderRadius:9,
+            border:`1px solid ${active?'var(--ink)':'var(--line)'}`,background:active?'var(--ink)':'var(--surface)',color:active?'var(--bg)':'var(--dim)',display:'flex',alignItems:'center',gap:8}}>
+            <span style={{width:9,height:9,borderRadius:'50%',background:dot(b),display:'inline-block',boxShadow:active?'0 0 0 2px var(--bg)':'none'}}></span>{b}
+          </button>);})}
+      </div>
+
+      {/* headline */}
+      <div key={brand+'h'} style={{fontSize:18,fontWeight:600,lineHeight:1.45,margin:'4px 0 22px',animation:'pop .25s',maxWidth:880}}>
+        <span style={{width:11,height:11,borderRadius:'50%',background:dot(brand),display:'inline-block',marginRight:9,verticalAlign:'baseline'}}></span>
+        {s.headline}
+      </div>
+
+      {/* stat strip */}
+      <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(160px,1fr))',gap:12,marginBottom:30}}>
+        {[['Visibility gaps',gaps.toLocaleString(),`found for ${brand}`],
+          ['Diagnosed & remedied',s.diagnosed,'engine-shaped content'],
+          ['Engines analyzed',engines.length,'each sees a different brand'],
+          ['Worst engine',engines[0],`${s.by_platform[engines[0]].rate}% invisible`]].map(([l,v,sub],i)=>(
+          <div key={i} style={{background:'var(--surface)',border:'1px solid var(--line)',borderRadius:12,padding:'15px 17px',boxShadow:'var(--shadow)'}}>
+            <div style={{fontSize:11.5,color:'var(--dim)',fontWeight:500}}>{l}</div>
+            <div style={{fontSize:String(v).length>10?17:25,fontWeight:700,marginTop:7,lineHeight:1.1,letterSpacing:'-.01em'}}>{v}</div>
+            <div style={{fontSize:11.5,color:'var(--faint)',marginTop:5}}>{sub}</div>
+          </div>))}
+      </div>
+
+      {/* heatmap */}
+      <div style={{marginBottom:14}}>
+        <h2 style={{fontSize:16,fontWeight:700,letterSpacing:'-.01em'}}>Split map</h2>
+        <div style={{fontSize:13,color:'var(--dim)',marginTop:4}}>Absence rate by engine × topic. Same brand, same questions — each engine sees a different brand.</div>
+      </div>
+      <div key={brand+'m'} style={{overflowX:'auto',background:'var(--surface)',border:'1px solid var(--line)',borderRadius:14,padding:'18px 18px 14px',boxShadow:'var(--shadow)',marginBottom:34}}>
+        <table style={{borderCollapse:'separate',borderSpacing:4,fontSize:11,width:'100%'}}>
+          <thead><tr><th style={{width:96}}></th>{engines.map(e=><th key={e} style={{padding:'0 2px 10px',fontWeight:500,textAlign:'center',cursor:'pointer'}} onClick={()=>setEngine(e)}>
+            <div style={{fontSize:11,color:engine===e?'var(--ink)':'var(--dim)',fontWeight:engine===e?600:500,lineHeight:1.2}}>{e}</div>
+            <div className="mono" style={{fontSize:12,fontWeight:600,marginTop:3,color:'var(--ink)'}}>{s.by_platform[e].rate}%</div></th>)}</tr></thead>
+          <tbody>{topics.map((t,ti)=><tr key={t}>
+            <td style={{padding:'0 12px 0 0',color:'var(--dim)',whiteSpace:'nowrap',textAlign:'right',fontSize:12}}>{t}</td>
+            {engines.map(e=>{const r=look[e+'|'+t];return<td key={e} style={{padding:0}}>
+              <div className="cell mono" title={`${e} · ${t}: ${r??'—'}% invisible`} style={{height:36,borderRadius:7,background:r==null?'var(--surface2)':heat(r,dark),display:'flex',alignItems:'center',justifyContent:'center',fontWeight:600,fontSize:11.5,color:r==null?'var(--faint)':txtOn(r,dark),animation:'pop .3s both',animationDelay:`${ti*25}ms`}}>{r==null?'·':r}</div>
+            </td>;})}
+          </tr>)}</tbody>
+        </table>
+        <div style={{display:'flex',alignItems:'center',gap:10,marginTop:14,fontSize:11,color:'var(--dim)'}}>
+          <span>visible</span>
+          <div style={{flex:1,maxWidth:200,height:8,borderRadius:4,background:`linear-gradient(90deg,${heat(0,dark)},${heat(50,dark)},${heat(100,dark)})`}}></div>
+          <span>invisible</span>
+          <span style={{marginLeft:'auto',color:'var(--faint)'}}>click an engine column to see its gaps below ↓</span>
+        </div>
+      </div>
+
+      {/* engine-grouped gaps */}
+      <div style={{display:'flex',alignItems:'center',gap:12,marginBottom:6,flexWrap:'wrap'}}>
+        <h2 style={{fontSize:16,fontWeight:700,letterSpacing:'-.01em'}}>Action plan</h2>
+        <span style={{fontSize:13,color:'var(--dim)'}}>— gaps in</span>
+        <select value={engine||''} onChange={e=>setEngine(e.target.value)} style={{fontSize:13,fontFamily:'inherit',padding:'6px 10px',borderRadius:8,border:'1px solid var(--line)',background:'var(--surface)',color:'var(--ink)',cursor:'pointer'}}>
+          {engines.map(e=><option key={e} value={e}>{e} ({s.by_platform[e].rate}% invisible)</option>)}
+        </select>
+        <span style={{fontSize:12.5,color:'var(--faint)',marginLeft:'auto'}}>sorted by priority · P1 = fix first</span>
+      </div>
+      <div style={{fontSize:13,color:'var(--dim)',marginBottom:16}}>Start with <b style={{color:'var(--ink)'}}>{engine}</b> — your weakest engine first. Each card opens a ready-to-publish fix you can copy.</div>
+      <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(330px,1fr))',gap:12,paddingBottom:64}} key={brand+engine}>
+        {engineGaps.length?engineGaps.map((r,i)=><Gap key={i} r={r} idx={i}/>):
+          <div style={{color:'var(--faint)',fontSize:13,padding:'20px 0'}}>No diagnosed gaps for {engine} in this run.</div>}
+      </div>
+    </div>);
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>

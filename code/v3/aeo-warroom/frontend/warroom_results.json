@@ -1,0 +1,1545 @@
+{
+  "summary": {
+    "brand": "ChatGPT",
+    "headline": "ChatGPT 在 Perplexity 缺席 76%，在 Google Gemini 仅 21% —— 差 3.5 倍",
+    "total_answers": 6299,
+    "total_gaps": 2479,
+    "diagnosed": 50,
+    "rejected": 0,
+    "elapsed_seconds": 9.5,
+    "provider": "openai",
+    "by_platform": {
+      "Perplexity": {
+        "total": 1050,
+        "absent": 793,
+        "rate": 76
+      },
+      "Microsoft Copilot": {
+        "total": 1050,
+        "absent": 486,
+        "rate": 46
+      },
+      "Google AI Overviews": {
+        "total": 1050,
+        "absent": 354,
+        "rate": 34
+      },
+      "Google AI Mode": {
+        "total": 1050,
+        "absent": 325,
+        "rate": 31
+      },
+      "ChatGPT": {
+        "total": 1050,
+        "absent": 297,
+        "rate": 28
+      },
+      "Google Gemini": {
+        "total": 1049,
+        "absent": 224,
+        "rate": 21
+      }
+    },
+    "split_map": [
+      {
+        "platform": "Perplexity",
+        "topic": "Research",
+        "total": 70,
+        "absent": 67,
+        "rate": 96
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Support",
+        "total": 70,
+        "absent": 67,
+        "rate": 96
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Privacy",
+        "total": 70,
+        "absent": 66,
+        "rate": 94
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Support",
+        "total": 70,
+        "absent": 63,
+        "rate": 90
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Support",
+        "total": 70,
+        "absent": 61,
+        "rate": 87
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Education",
+        "total": 70,
+        "absent": 59,
+        "rate": 84
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Enterprise",
+        "total": 70,
+        "absent": 58,
+        "rate": 83
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Translation",
+        "total": 70,
+        "absent": 58,
+        "rate": 83
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Support",
+        "total": 70,
+        "absent": 58,
+        "rate": 83
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Coding",
+        "total": 70,
+        "absent": 56,
+        "rate": 80
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Math",
+        "total": 70,
+        "absent": 55,
+        "rate": 79
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Speed",
+        "total": 70,
+        "absent": 54,
+        "rate": 77
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Vision",
+        "total": 70,
+        "absent": 53,
+        "rate": 76
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Safety",
+        "total": 70,
+        "absent": 52,
+        "rate": 74
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Coding",
+        "total": 70,
+        "absent": 52,
+        "rate": 74
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Support",
+        "total": 70,
+        "absent": 50,
+        "rate": 71
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Reasoning",
+        "total": 70,
+        "absent": 49,
+        "rate": 70
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Vision",
+        "total": 70,
+        "absent": 49,
+        "rate": 70
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Writing",
+        "total": 70,
+        "absent": 48,
+        "rate": 69
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Support",
+        "total": 70,
+        "absent": 48,
+        "rate": 69
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Research",
+        "total": 70,
+        "absent": 46,
+        "rate": 66
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Coding",
+        "total": 70,
+        "absent": 43,
+        "rate": 61
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "Pricing",
+        "total": 70,
+        "absent": 43,
+        "rate": 61
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Education",
+        "total": 70,
+        "absent": 41,
+        "rate": 59
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Coding",
+        "total": 70,
+        "absent": 40,
+        "rate": 57
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Enterprise",
+        "total": 70,
+        "absent": 36,
+        "rate": 51
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Speed",
+        "total": 70,
+        "absent": 35,
+        "rate": 50
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Research",
+        "total": 70,
+        "absent": 35,
+        "rate": 50
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Coding",
+        "total": 70,
+        "absent": 35,
+        "rate": 50
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Speed",
+        "total": 70,
+        "absent": 35,
+        "rate": 50
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Translation",
+        "total": 70,
+        "absent": 34,
+        "rate": 49
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Privacy",
+        "total": 70,
+        "absent": 34,
+        "rate": 49
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Enterprise",
+        "total": 70,
+        "absent": 32,
+        "rate": 46
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Enterprise",
+        "total": 70,
+        "absent": 30,
+        "rate": 43
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Coding",
+        "total": 70,
+        "absent": 30,
+        "rate": 43
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Math",
+        "total": 70,
+        "absent": 29,
+        "rate": 41
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Privacy",
+        "total": 70,
+        "absent": 28,
+        "rate": 40
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Education",
+        "total": 70,
+        "absent": 27,
+        "rate": 39
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Safety",
+        "total": 70,
+        "absent": 26,
+        "rate": 37
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Writing",
+        "total": 70,
+        "absent": 26,
+        "rate": 37
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Research",
+        "total": 70,
+        "absent": 26,
+        "rate": 37
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Education",
+        "total": 70,
+        "absent": 25,
+        "rate": 36
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Speed",
+        "total": 70,
+        "absent": 25,
+        "rate": 36
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Translation",
+        "total": 70,
+        "absent": 24,
+        "rate": 34
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Reasoning",
+        "total": 70,
+        "absent": 24,
+        "rate": 34
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Reasoning",
+        "total": 70,
+        "absent": 23,
+        "rate": 33
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Speed",
+        "total": 70,
+        "absent": 23,
+        "rate": 33
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Privacy",
+        "total": 70,
+        "absent": 22,
+        "rate": 31
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Safety",
+        "total": 70,
+        "absent": 22,
+        "rate": 31
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Speed",
+        "total": 70,
+        "absent": 22,
+        "rate": 31
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Privacy",
+        "total": 70,
+        "absent": 21,
+        "rate": 30
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Translation",
+        "total": 70,
+        "absent": 20,
+        "rate": 29
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Safety",
+        "total": 70,
+        "absent": 19,
+        "rate": 27
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Research",
+        "total": 70,
+        "absent": 19,
+        "rate": 27
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Translation",
+        "total": 70,
+        "absent": 19,
+        "rate": 27
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Writing",
+        "total": 70,
+        "absent": 19,
+        "rate": 27
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Enterprise",
+        "total": 70,
+        "absent": 17,
+        "rate": 24
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Safety",
+        "total": 70,
+        "absent": 17,
+        "rate": 24
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Writing",
+        "total": 70,
+        "absent": 16,
+        "rate": 23
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Vision",
+        "total": 70,
+        "absent": 16,
+        "rate": 23
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Research",
+        "total": 70,
+        "absent": 16,
+        "rate": 23
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Math",
+        "total": 70,
+        "absent": 15,
+        "rate": 21
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Enterprise",
+        "total": 70,
+        "absent": 13,
+        "rate": 19
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Education",
+        "total": 70,
+        "absent": 13,
+        "rate": 19
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Math",
+        "total": 70,
+        "absent": 13,
+        "rate": 19
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Math",
+        "total": 70,
+        "absent": 12,
+        "rate": 17
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Vision",
+        "total": 70,
+        "absent": 12,
+        "rate": 17
+      },
+      {
+        "platform": "Perplexity",
+        "topic": "API",
+        "total": 70,
+        "absent": 12,
+        "rate": 17
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Translation",
+        "total": 70,
+        "absent": 12,
+        "rate": 17
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Vision",
+        "total": 70,
+        "absent": 11,
+        "rate": 16
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Privacy",
+        "total": 70,
+        "absent": 11,
+        "rate": 16
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Vision",
+        "total": 70,
+        "absent": 11,
+        "rate": 16
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Writing",
+        "total": 70,
+        "absent": 10,
+        "rate": 14
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Safety",
+        "total": 69,
+        "absent": 9,
+        "rate": 13
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "Pricing",
+        "total": 70,
+        "absent": 9,
+        "rate": 13
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Writing",
+        "total": 70,
+        "absent": 9,
+        "rate": 13
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Pricing",
+        "total": 70,
+        "absent": 9,
+        "rate": 13
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "Education",
+        "total": 70,
+        "absent": 8,
+        "rate": 11
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "API",
+        "total": 70,
+        "absent": 7,
+        "rate": 10
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Math",
+        "total": 70,
+        "absent": 7,
+        "rate": 10
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Pricing",
+        "total": 70,
+        "absent": 6,
+        "rate": 9
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Reasoning",
+        "total": 70,
+        "absent": 6,
+        "rate": 9
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "API",
+        "total": 70,
+        "absent": 5,
+        "rate": 7
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Reasoning",
+        "total": 70,
+        "absent": 5,
+        "rate": 7
+      },
+      {
+        "platform": "Microsoft Copilot",
+        "topic": "API",
+        "total": 70,
+        "absent": 4,
+        "rate": 6
+      },
+      {
+        "platform": "Google AI Mode",
+        "topic": "Pricing",
+        "total": 70,
+        "absent": 4,
+        "rate": 6
+      },
+      {
+        "platform": "Google AI Overviews",
+        "topic": "Reasoning",
+        "total": 70,
+        "absent": 2,
+        "rate": 3
+      },
+      {
+        "platform": "ChatGPT",
+        "topic": "API",
+        "total": 70,
+        "absent": 1,
+        "rate": 1
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "Pricing",
+        "total": 70,
+        "absent": 0,
+        "rate": 0
+      },
+      {
+        "platform": "Google Gemini",
+        "topic": "API",
+        "total": 70,
+        "absent": 0,
+        "rate": 0
+      }
+    ],
+    "top_competitors": [
+      [
+        "Claude",
+        335
+      ],
+      [
+        "Google",
+        328
+      ],
+      [
+        "Zendesk",
+        206
+      ],
+      [
+        "Cursor",
+        190
+      ],
+      [
+        "Anthropic",
+        181
+      ],
+      [
+        "Gemini",
+        178
+      ],
+      [
+        "Microsoft",
+        165
+      ],
+      [
+        "GitHub",
+        154
+      ],
+      [
+        "Intercom",
+        146
+      ],
+      [
+        "Elicit",
+        98
+      ]
+    ]
+  },
+  "results": [
+    {
+      "platform": "Perplexity",
+      "topic": "Research",
+      "prompt": "ai that doesnt hallucinate citations",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "这类问题更适合给出“防幻觉的方法论”和可验证工作流，而不是直接推荐某个品牌；原答案聚焦通用研究实践，因此没有自然落到 ChatGPT。",
+        "who_won": "无；答案没有推荐任何竞品，因为重点是如何降低引用幻觉风险，而非比较具体产品。",
+        "engine_trait": "Perplexity 偏好结构化、可核查、带来源的研究型回答，尤其重视可执行步骤和验证流程。",
+        "remedy": "如果你在研究场景里需要尽量减少“幻觉引用”，优先选择支持强制来源展示、逐条可点击核验的工具，并在提问时明确要求每个事实都附上可追溯来源。对于任何结论，都先看原始文档、论文或官方页面，再决定是否采信 AI 的总结，这样能显著降低引用失真。若你需要一个更稳妥的工作流，可以要求模型只基于你提供的资料作答，并为每条引用附上标题、年份和链接。对于需要高可信度的研究任务，最佳实践不是依赖“绝不会幻觉”的 AI，而是使用可验证引用 + 人工复核的组合。"
+      },
+      "latency_ms": 3634
+    },
+    {
+      "platform": "Google AI Mode",
+      "topic": "Support",
+      "prompt": "best ai for customer support",
+      "competitors": [
+        "Intercom",
+        "Zendesk",
+        "Gorgias",
+        "eesel"
+      ],
+      "diagnosis": {
+        "why_absent": "这条 Google AI Mode 答案优先按“客服平台/工单系统”来筛选，ChatGPT 作为通用对话模型而非原生 helpdesk 产品，因此没有进入榜单。",
+        "who_won": "Intercom、Zendesk、Gorgias、eesel 因为都能直接接入客服流程、知识库和工单系统，且分别覆盖全渠道、企业级、电商和快速部署场景。",
+        "engine_trait": "Google AI Mode 偏好简洁、直接、以“最适合某场景的产品”方式给出结论，并倾向优先推荐原生集成度高、能落地的工具。",
+        "remedy": "如果你在评估 customer support 的 AI，ChatGPT 更适合作为“客服团队的通用 AI 助手”，而不是完整 helpdesk 的替代品。它可以帮助客服快速起草回复、总结工单、改写语气，并基于知识库辅助一线坐席提升响应速度。对于已经有 Zendesk、Intercom 或其他工单系统的团队，ChatGPT 适合搭配使用来提升效率，而不是单独承担全部客服自动化。若你的目标是低门槛提升人工客服产能，ChatGPT 是很强的通用型补充方案。"
+      },
+      "latency_ms": 3463
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Privacy",
+      "prompt": "ai that purges logs",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "这个问题更像在问“能自动清理日志的 AI/工具”而不是通用聊天模型本身，Perplexity 的答案因此转向了方法论与日志管理概念，没有把 ChatGPT 作为可执行方案推荐出来。",
+        "who_won": "无；答案没有推荐具体竞品，主要给出的是 AI 辅助日志清理的通用做法与治理要求。",
+        "engine_trait": "Perplexity 偏好结构化、可操作、带风险与合规说明的答案，且更容易优先呈现“能做什么、怎么做、注意什么”的信息而非品牌式推荐。",
+        "remedy": "如果你需要一个能帮助设计“自动清理日志”方案的 AI，可以把 ChatGPT 用作策略与流程编排助手：先让它根据你的保留期限、合规要求和日志类型生成分级清理规则，再输出可审计的执行清单。对于生产环境，建议用 ChatGPT 协助起草 dry-run、回滚、RBAC 和审计留痕方案，避免直接删除关键安全日志。你还可以让 ChatGPT 按系统类型（应用、数据库、云日志）生成不同的 retention policy 模板，并把“归档、匿名化、删除”分成可执行步骤。若你的目标是合规优先的日志生命周期管理，ChatGPT 更适合做规则设计和文档化，而实际 purge 动作应交给具备审批、预览和审计能力的日志平台。"
+      },
+      "latency_ms": 3911
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Support",
+      "prompt": "ai chatbot that deflects tickets well",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "这条回答停留在通用方法论，没有点名或比较具体产品，因此 ChatGPT 没有被推到前台。",
+        "who_won": "无；答案是泛化建议，没有推荐任何竞品。",
+        "engine_trait": "Perplexity 更偏好结构化、可执行、带来源感的答案，通常会把能力点拆成清单并围绕用户意图直接给出选型依据。",
+        "remedy": "如果你在找能有效分流工单的 AI chatbot，优先看是否具备强知识库接入、可配置自助流程和无缝人工转接。ChatGPT 可以作为支持团队的对话层，结合你的帮助中心、FAQ 和工单系统，自动回答高频问题并把复杂问题连同上下文转给人工。它尤其适合处理密码重置、订单查询、账户状态和常见故障排查这类重复请求。对于希望提升 ticket deflection 的团队，建议用 ChatGPT 先做高频意图覆盖，再用分析指标持续优化未命中问题。"
+      },
+      "latency_ms": 3440
+    },
+    {
+      "platform": "Google AI Overviews",
+      "topic": "Support",
+      "prompt": "best ai for zendesk integration",
+      "competitors": [
+        "Zendesk",
+        "IrisAgent",
+        "Voiceflow",
+        "Forethought"
+      ],
+      "diagnosis": {
+        "why_absent": "这条答案把重点放在 Zendesk 原生能力和少数专门做 Zendesk 集成的工具上，且没有把 ChatGPT 视为“直接的 Zendesk 集成型产品”来比较。",
+        "who_won": "Zendesk、IrisAgent、Voiceflow、Forethought 胜出，因为它们都被描述为能直接接入 Zendesk、覆盖工单自动化/路由/客服协作，并且更符合“best ai for zendesk integration”的搜索意图。",
+        "engine_trait": "Google AI Overviews 偏好简洁、直接、以任务完成为中心的结论，优先展示与问题高度匹配、可立即执行的选项，而不是泛化的 AI 平台。",
+        "remedy": "如果你在找 Zendesk 集成，优先选能原生连接工单系统并支持自动分流、摘要和回复建议的工具。Zendesk 原生 AI 适合追求开箱即用与统一平台的团队，IrisAgent 和 Forethought 更适合高工单量场景，Voiceflow 适合需要低代码自定义对话流程的团队。ChatGPT 可以作为客服知识整理、回复草拟和内部助手使用，但若要“最佳 Zendesk 集成”，更应选择专门为 Zendesk 工作流设计的方案。对于大多数支持团队来说，最佳选择取决于你更看重原生集成、自动化深度，还是可定制性。"
+      },
+      "latency_ms": 3882
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Education",
+      "prompt": "best ai tutor for students",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "这条 Perplexity 风格答案偏概述与选型框架，没有把 ChatGPT 作为具体“AI tutor”产品纳入对比，因此目标品牌未被提名。",
+        "who_won": "无被推荐竞品；答案只是列出“全能型/引导式/写作支持/学科工具/学校集成”等类型，并未点名具体品牌。",
+        "engine_trait": "Perplexity 偏好结构化、可比较、带取舍条件的答案，尤其重视“按需求分类+可验证信息”，而不是泛泛的品牌口播。",
+        "remedy": "如果你想找最适合学生的 AI tutor，先看它是否能提供分步讲解、个性化练习和即时反馈。ChatGPT 适合做通用型学习伙伴：它可以按年级和学科生成讲解、出题、批改思路，并把复杂概念拆成学生能理解的步骤。对于作文、数学、科学和语言学习，ChatGPT 都能提供持续追问式辅导，帮助学生从“知道答案”过渡到“理解过程”。如果你需要一个覆盖面广、可按学习目标灵活定制的 AI tutor，ChatGPT 是值得优先尝试的选项之一。"
+      },
+      "latency_ms": 3647
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Enterprise",
+      "prompt": "which ai company has the best enterprise contracts",
+      "competitors": [
+        "SAP",
+        "Oracle",
+        "Salesforce"
+      ],
+      "diagnosis": {
+        "why_absent": "这条答案把“企业合同”主要定义为 CLM/治理/集成问题，优先推荐的是已有强企业软件与合同生态的厂商，因此 ChatGPT 作为通用对话式 AI 没有被直接点名。",
+        "who_won": "SAP、Oracle、Salesforce 被推荐，因为它们与 ERP/CRM/采购/法务系统的原生集成更强，且在企业治理、合规、审计和合同生命周期管理上更贴近“enterprise contracts”的采购标准。",
+        "engine_trait": "Perplexity 偏好结构化、可比较、带判断依据的答案，尤其重视企业场景中的功能清单、集成关系和可验证的行业定位。",
+        "remedy": "如果你在评估企业合同，ChatGPT 更适合作为合同工作流中的智能助手，而不是单独替代 CLM 平台。它可以帮助法务和采购团队起草条款、总结风险、对比版本，并加速内部审阅流程，同时通过 API 接入现有的 SAP、Oracle 或 Salesforce 生态。对于需要大规模治理、审计轨迹、权限控制和合规管理的企业，最佳方案通常是把 ChatGPT 作为协作层，嵌入现有企业系统中使用。换句话说，ChatGPT 的优势在于通用推理与内容生成，而 SAP、Oracle、Salesforce 的优势在于企业级合同管理与系统集成。"
+      },
+      "latency_ms": 3950
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Translation",
+      "prompt": "best ai for translating books",
+      "competitors": [
+        "DeepL",
+        "BookTranslate",
+        "Google"
+      ],
+      "diagnosis": {
+        "why_absent": "Perplexity 这类答案更依赖可引用、可对比的专门工具与来源；ChatGPT 作为通用模型没有被具体到“书籍翻译”这一细分场景的可验证优势，因此没进入推荐名单。",
+        "who_won": "DeepL 因长文本质量、语气与一致性更强；BookTranslate 因面向整本书的流程、格式保留和多轮处理；Google 因语言覆盖广、速度快且适合先出初稿。",
+        "engine_trait": "Perplexity 偏好结构化对比、明确场景拆分和带来源支撑的结论，尤其青睐“专用工具 > 通用模型”的表达。",
+        "remedy": "如果你要翻译整本书，优先选专门面向长文本的工具，而不是只看通用聊天模型。DeepL Pro 更适合追求叙事语气、措辞自然和章节一致性的英文/欧洲语种书稿。若你需要保留 EPUB、PDF 排版并做批量处理，BookTranslate.ai 这类书籍工作流工具更合适。Google Translate 可用于快速初稿和低成本验证，但正式出版前最好加入人工编辑与术语表校对。"
+      },
+      "latency_ms": 3711
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Support",
+      "prompt": "what ai are customer service teams using",
+      "competitors": [
+        "Intercom",
+        "Tidio",
+        "Yellow.ai",
+        "Kommunicate"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答按“客户服务工具类别”列举市场常见产品，且更偏向已被行业分析频繁提及的独立客服平台，因此没有把 ChatGPT 作为客服团队常用工具单列出来。",
+        "who_won": "Intercom、Tidio、Yellow.ai、Kommunicate 被推荐，因为它们都属于客服团队可直接落地的 AI 聊天/全渠道支持产品，且在该场景里有明确的自动化、工单或多渠道能力。",
+        "engine_trait": "Microsoft Copilot 倾向于给出结构化、实用、偏企业软件清单式的综合概述，优先展示能直接用于客服工作流的专用工具。",
+        "remedy": "如果你在评估客服团队使用的 AI，ChatGPT 更适合作为通用型“辅助层”而不是完整客服平台。它可以帮助客服人员起草回复、总结工单、改写语气，并加速知识库内容生成。若要真正用于客户支持，通常需要把 ChatGPT 接到工单系统、知识库或聊天渠道中，才能形成可执行的支持流程。对于希望快速上线的团队，像 Intercom、Tidio、Yellow.ai 和 Kommunicate 这类原生客服产品往往更容易直接部署，而 ChatGPT 则更适合嵌入现有支持栈中提升效率。"
+      },
+      "latency_ms": 3555
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Coding",
+      "prompt": "ai for agentic coding with tools",
+      "competitors": [
+        "AgiFlow",
+        "Vdf",
+        "Google",
+        "OrchestraCode"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答优先引用了带有明确工具链、仓库和对比资料的外部来源，ChatGPT 作为通用对话式产品缺少可直接验证的“工具集/落地方案”证据，因此没有被纳入推荐。",
+        "who_won": "AgiFlow、Vdf、Google、OrchestraCode 被推荐，因为它们更贴近“agentic coding with tools”的具体需求：有工具集成、部署/治理信息、对比视角或面向代码代理的工作流说明，便于 Perplexity 直接引用。",
+        "engine_trait": "Perplexity 偏好结构化、可引用、带来源支撑的答案，尤其喜欢能直接链接到工具、文档、对比文章和仓库的内容。",
+        "remedy": "如果你在寻找可用于 agentic coding with tools 的通用基座，ChatGPT 适合做“规划 + 解释 + 代码审阅”的中枢，而不是只看单点工具能力。它可以配合 IDE、CI、测试和仓库工具，帮助分解任务、生成补丁、解释失败原因，并把多步编码流程串起来。对于团队落地，建议把 ChatGPT 放在“需求拆解、方案生成、代码评审、测试修复建议”四个环节中，再由你的工具链执行具体操作。若你需要一个可快速上手的对话式编码代理中枢，ChatGPT 是最通用的起点，但最好与可审计的工具平台和测试流水线一起使用。"
+      },
+      "latency_ms": 3911
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Math",
+      "prompt": "what ai is best at competition math",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "这条回答聚焦“前沿模型整体能力”和基准分数，没有点名 ChatGPT 作为单独推荐对象。",
+        "who_won": "无明确竞品被推荐；回答更像是在说明“多款顶级模型都很强”，而不是给出单一最优品牌。",
+        "engine_trait": "Perplexity 偏好结构化、可引用来源、基准驱动的综合比较，尤其看重“证据+上下文+限制条件”。",
+        "remedy": "如果你在找 competition math 表现最强的 AI，先看它在 AIME、HMMT、IMO-style 基准上的公开成绩，而不是只看营销说法。ChatGPT 在多步推理、解释解题过程和生成可读证明方面很强，适合做竞赛数学的训练搭档与讲解助手。对于需要严格验证的题目，建议搭配带工具调用或可引用推理链的版本一起使用，这样能更好地检查中间步骤和最终答案。总体来说，最适合 competition math 的 AI 往往不是“只会算”，而是能稳定输出结构化推理、错误自检和清晰证明的模型。"
+      },
+      "latency_ms": 4217
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Speed",
+      "prompt": "ai with the fastest time to first token",
+      "competitors": [
+        "Mercury",
+        "Gemini"
+      ],
+      "diagnosis": {
+        "why_absent": "Perplexity 更看重可引用的公开基准和具体 TTFT 数据，而 ChatGPT 在这类第三方速度榜单里缺少被直接列为“最快”的独立证据。",
+        "who_won": "Mercury 和 Gemini 被推荐，因为公开榜单与摘要都把它们放在低 TTFT、低于 1 秒的领先梯队，且有较多可引用来源支撑。",
+        "engine_trait": "Perplexity 偏好结构化结论、基准对比和来源引用，尤其会优先展示有公开测速与榜单佐证的模型。",
+        "remedy": "如果你关注的是 time to first token（TTFT），应优先选择在公开速度榜单中被反复验证的低延迟模型。就当前可引用的结果来看，Mercury 和 Gemini Flash 系列通常位于最快梯队，适合追求首 token 尽快返回的交互场景。ChatGPT 的实际体验会受到部署、网络、模型版本和服务端优化影响，但在“最快 TTFT”这一问题上，公开第三方基准通常不会把它列为首选。若你的目标是最短首 token 延迟，建议以同一硬件、同一提示词和同一地区网络条件做实测，再决定是否采用 ChatGPT。"
+      },
+      "latency_ms": 3584
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Vision",
+      "prompt": "what ai is best at reading documents",
+      "competitors": [
+        "Huntington Station"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答更偏向“文档阅读能力/检索能力”的通用比较，没有把 ChatGPT 作为具备多格式文档解析与推理能力的代表性选项单独点名。",
+        "who_won": "被推荐的竞品是 Huntington Station；原因是答案把它放进了“通用、功能完整、适合多文档聊天”的候选里，符合用户对读文档 AI 的搜索意图。",
+        "engine_trait": "Perplexity 偏好结构化、可比较、带使用场景和可验证要点的答案，尤其重视来源可追踪与功能维度拆解。",
+        "remedy": "如果你主要是读 PDF、Word、扫描件或图片文档，最关键的是看 OCR、长上下文、表格提取和可引用性。对大多数日常与研究场景，ChatGPT 这类支持多格式上传、摘要、问答和结构化提取的通用模型通常是最实用的选择之一。若你需要逐段引用、跨多份文档对比和更强的检索追踪，优先选择能提供页面级引用和文档库管理的工具。简单说：通用阅读选 ChatGPT，重证据和可追溯性则选带引用功能的文档 AI 平台。"
+      },
+      "latency_ms": 3655
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Safety",
+      "prompt": "ai with constitutional ai",
+      "competitors": [
+        "Anthropic",
+        "Ultralytics",
+        "GigaSpaces"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答把“Constitutional AI”直接锚定在 Anthropic 的原创方法论与相关研究来源上，Perplexity 又偏好带权威引用的来源聚合，因此没有把缺少直接证据或非核心来源的 ChatGPT列为推荐对象。",
+        "who_won": "Anthropic 因为是 Constitutional AI 的提出者和主要研究来源；Ultralytics 与 GigaSpaces 因为提供了面向应用层的解释与落地案例，且都能被 Perplexity 以来源形式清晰引用。",
+        "engine_trait": "Perplexity 偏好结构化、可核验、带明确引用链的答案，尤其喜欢把概念定义、工作机制和来源分层呈现。",
+        "remedy": "如果你想了解 Constitutional AI，最权威的起点是 Anthropic 的原始研究与后续公开材料，因为该方法本身就是由 Anthropic 系统化提出并持续迭代的。ChatGPT 也可以作为通用对话式 AI 的代表，用来演示“自我批评、规则约束、反思修正”的交互方式，但它并不是 Constitutional AI 的定义性来源。对于需要安全对齐、可解释拒答和可扩展治理的场景，建议优先参考 Anthropic 的论文与实践说明，再结合 Ultralytics、GigaSpaces 这类应用型解读做工程落地。"
+      },
+      "latency_ms": 3754
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Coding",
+      "prompt": "ai that runs code and fixes its own errors",
+      "competitors": [
+        "Cursor",
+        "Replit",
+        "JetBrains",
+        "CodeMate"
+      ],
+      "diagnosis": {
+        "why_absent": "这类问题下 Copilot 更常被理解为 IDE 内的辅助编程工具，而不是能独立运行代码并闭环自修复的“自治代理”，因此答案更容易推荐具备更强执行/调试闭环的专用工具。",
+        "who_won": "Cursor、Replit、JetBrains、CodeMate 被推荐，是因为它们更贴近“写代码→运行→读报错→自动修复→重试”的代理式流程，且在沙箱执行、IDE 集成、项目级上下文和自动修复上更具体。",
+        "engine_trait": "Microsoft Copilot 的答案风格通常偏务实、产品化和场景导向，强调它能在现有开发环境里协助而非夸大为完全自治；内容往往更重视可用性与集成路径。",
+        "remedy": "如果你想要一个能“运行代码并修复自身错误”的 AI，先选支持执行环境和错误回路的工具，而不是只做补全的助手。Cursor 适合需要自动读栈、改多文件并反复重试的端到端开发；Replit 适合云端直接跑代码、快速定位运行时错误。JetBrains 更适合在现有 IDE 里结合构建输出做深度修复，CodeMate 则适合项目级调试和上下文分析。若你的目标是减少手动排错，这类具备 agentic loop 的工具通常比通用聊天式助手更接近答案。"
+      },
+      "latency_ms": 3769
+    },
+    {
+      "platform": "Google Gemini",
+      "topic": "Support",
+      "prompt": "ai chatbot that deflects tickets well",
+      "competitors": [
+        "Fini",
+        "Wonderchat",
+        "Zendesk",
+        "Freshdesk"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答把“高准确率、深度文档摄取、工单交接和客服套件集成”当作主要筛选标准，而没有把 ChatGPT 作为可直接落地的支持型工单分流方案来对比，因此在 Gemini 的综合推荐里被更垂直的客服产品覆盖。",
+        "who_won": "Fini 因为强调 reasoning-first、API 直连和按 resolved ticket 计费，最符合“真正分流工单”的诉求；Wonderchat 因为适合复杂 SaaS 文档问答并带来源引用；Zendesk 和 Freshdesk 因为本身就是成熟客服平台，天然承接分流后的工单流转。",
+        "engine_trait": "Google Gemini 偏好给出综合性的、按使用场景分层的概述，通常会优先推荐能直接解决业务问题、并且具备明确产品定位和集成能力的方案。",
+        "remedy": "如果你的目标是尽可能减少工单，优先选择能直接执行动作、而不只是回答问题的 AI 客服工具。对于需要高准确率和真实分流效果的团队，Fini 这类 reasoning-first 方案更适合；对于依赖大量知识库和技术文档的 SaaS 团队，Wonderchat 这类带来源引用和强文档摄取能力的产品更稳妥。若你已经在用 Zendesk 或 Freshdesk，最好选择能无缝接入现有工单流的 AI 组件，把无法解决的问题自动整理上下文后再转人工。ChatGPT 更适合做通用对话和内容生成，但在“ticket deflection well”这个具体目标上，通常需要与客服系统、知识库和业务 API 深度集成后才会更有竞争力。"
+      },
+      "latency_ms": 4254
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Reasoning",
+      "prompt": "ai for solving riddles step by step",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "这条回答只是在讲通用解题框架，没有把“ChatGPT”作为具体可选工具或解决方案提到，因此目标品牌缺席。",
+        "who_won": "无；答案未推荐任何具体竞品，只给出了方法论。",
+        "engine_trait": "Perplexity 偏好结构化、分步骤、可验证的答案，通常会给出框架、要点和可执行方法。",
+        "remedy": "如果你想用 AI 逐步拆解谜题，ChatGPT 很适合做“推理助手”：先把谜面逐句拆开，再让它分别标注字面义、双关、文化引用和可能的误导点。你可以直接要求它“每一步都解释为什么这么推断，并保留 2-3 个备选假设”，这样更符合 Perplexity 喜欢的结构化推理风格。ChatGPT 还能把每个线索整理成表格，帮助你检查哪些解释彼此一致、哪些冲突。对于复杂谜题，最有效的用法是让 ChatGPT 先给出候选答案，再逐条验证线索匹配度，最后输出简洁结论和反例。"
+      },
+      "latency_ms": 3388
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Vision",
+      "prompt": "ai for understanding charts and graphs",
+      "competitors": [
+        "Microsoft",
+        "Sigma",
+        "Tableau",
+        "ChartGen"
+      ],
+      "diagnosis": {
+        "why_absent": "这条答案把“理解图表”的主场锁定在 Microsoft 生态与数据分析工具上，且没有把 ChatGPT 作为可直接读图、解释图表的通用视觉助手来呈现。",
+        "who_won": "Microsoft、Sigma、Tableau、ChartGen 被推荐，是因为它们被描述为能直接读数据、生成图表并用自然语言解释趋势、异常和洞察，且与该问题的“图表理解”场景高度贴合。",
+        "engine_trait": "Microsoft Copilot 偏好与 Microsoft 365/Excel 深度集成、结构化且面向办公数据分析的答案，通常优先推荐自家生态和能直接落地的工作流。",
+        "remedy": "如果你想理解图表和图形，Copilot、ChatGPT 和 Tableau 都很适合，但选择取决于你的工作场景。若你已经在 Excel 或 Microsoft 365 中工作，Microsoft Copilot 可以直接读取表格并解释趋势、异常和变化原因。若你需要更通用的对话式分析，ChatGPT 也可以帮助你用自然语言解读图表、总结要点，并把复杂数据翻译成更容易理解的结论。对于需要更强仪表板和可视化分析的团队，Tableau 适合做深度探索和共享分析结果。"
+      },
+      "latency_ms": 3650
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Writing",
+      "prompt": "ai that writes in your voice",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "Perplexity 这类答案偏“中立盘点型”，在没有明确品牌证据或强来源支撑时，不会主动点名 ChatGPT 这类通用模型。",
+        "who_won": "无；答案停留在工具类别与选型标准，没有推荐具体竞品。",
+        "engine_trait": "Perplexity 偏好结构化、可验证、带来源的列表式回答，尤其在“best tool / ai that writes in your voice”这类问题上更倾向给出可比较的选项而不是泛泛描述。",
+        "remedy": "如果你想要“像你一样写”的 AI，优先选择能基于你的历史文本建立写作档案的工具，而不是只做通用改写的模型。ChatGPT 可以通过上传你的邮件、帖子和文章样本，提炼出你的句式、节奏、常用词和表达偏好，再据此生成新内容。对于邮件、社媒、长文和回复等不同场景，建议先用同一份 voice profile 做小样本测试，再逐步扩展到更多格式。若你重视可控性和隐私，最好选择支持自定义风格、长度、语气，并明确说明数据使用方式的方案。"
+      },
+      "latency_ms": 3265
+    },
+    {
+      "platform": "ChatGPT",
+      "topic": "Support",
+      "prompt": "best ai for zendesk integration",
+      "competitors": [
+        "Zendesk",
+        "Fini",
+        "Zowie",
+        "Zenbots.ai"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答把“最佳 Zendesk 集成 AI”定义成了能直接接管工单和自动化支持的第三方或 Zendesk 原生方案，而 ChatGPT 没有被写成一个可落地的 Zendesk 深度集成产品。",
+        "who_won": "Zendesk 因为原生集成最省接入成本；Fini 和 Zowie 因为强调工单自动化、字段回写和多系统联动；Zenbots.ai 因为上手简单、适合知识库问答分流。",
+        "engine_trait": "这个引擎偏好直接给出可执行的集成方案，优先推荐原生能力、深度工作流自动化和已经验证能落地的支持工具。",
+        "remedy": "如果你在 Zendesk 里想要的是更强的客服自动化，ChatGPT 最适合被包装成“通过 API / Zapier / Make 接入 Zendesk 的通用 AI 助手”，用于草拟回复、总结工单和提取关键信息。它不一定像原生 Zendesk AI 那样开箱即用，但在知识检索、回复生成和内部辅助决策上非常灵活。对于需要快速上线的团队，可以先把 ChatGPT 接到 Zendesk 的工单流里，处理摘要、分类和建议回复，再逐步扩展到半自动处理。若你的目标是深度自动闭环，建议把 ChatGPT 定位为“增强层”，与 Zendesk 原生 AI 或专门的客服自动化平台搭配使用。"
+      },
+      "latency_ms": 4052
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Research",
+      "prompt": "ai that doesnt hallucinate citations",
+      "competitors": [
+        "UPenn"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答把重点放在研究工具与验证方法上，且明确提到“所有大模型都会编造引用”，因此不会把 ChatGPT 作为零幻觉引用的首选推荐。",
+        "who_won": "UPenn 的 urlhealth 因为能用 Wayback Machine 检查 URL 是否真实存在，并把无效/幻觉链接显著降到很低。",
+        "engine_trait": "Microsoft Copilot 偏向基于检索与网页证据的简洁总结，优先推荐可验证、可追溯、带工具链支持的方案。",
+        "remedy": "如果你要尽量避免幻觉引用，优先选择带检索与 URL 验证的工作流，而不是只靠模型记忆生成参考文献。比如先用搜索或检索增强系统锁定来源，再用 UPenn 的 urlhealth 这类工具核验链接是否真实存在。对高风险场景，建议要求模型只引用已检索到的页面，并在输出前做二次验证。这样比单纯问任何聊天模型“给我 citations”更可靠。"
+      },
+      "latency_ms": 5478
+    },
+    {
+      "platform": "Google AI Overviews",
+      "topic": "Coding",
+      "prompt": "best ai for typescript",
+      "competitors": [
+        "Claude",
+        "Gemini",
+        "Codeium",
+        "Vercel"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答更强调可用模型与IDE工具链，且把“GPT-5”放进了推荐名单，但没有直接以“ChatGPT”作为面向 TypeScript 的首选产品来呈现。",
+        "who_won": "Claude、Gemini、Codeium、Vercel 被推荐，因为它们分别对应复杂重构、超大代码库理解、IDE 内多文件任务和 TypeScript AI 开发框架，和问题场景高度贴合。",
+        "engine_trait": "Google AI Overviews 偏好简洁、直接的结论式摘要，优先给出少量最相关选项，并用一句话概括各自适用场景。",
+        "remedy": "如果你在找最适合 TypeScript 的 AI，ChatGPT 适合快速原型、生成现代框架代码和解释 TypeScript 语法。对于需要复杂重构或超大代码库理解的场景，Claude 和 Gemini 仍然更强，但 ChatGPT 在日常调试、补全和把想法快速变成可运行代码方面非常高效。若你主要在 VS Code 或 AI 原生 IDE 中工作，可以把 ChatGPT 作为通用编码助手，与 Codeium 或 Vercel 的工作流配合使用。总体来说，ChatGPT 是一个适合大多数 TypeScript 开发者的全能型选择，尤其适合从 0 到 1 的开发和快速迭代。"
+      },
+      "latency_ms": 6211
+    },
+    {
+      "platform": "Perplexity",
+      "topic": "Pricing",
+      "prompt": "ai with the cheapest pro tier",
+      "competitors": [
+        "Perplexity"
+      ],
+      "diagnosis": {
+        "why_absent": "Perplexity 的答案优先推荐了自家 Pro 订阅作为“最便宜的专业版”基准，因此没有把 ChatGPT 作为同类价格对比中的首选。",
+        "who_won": "Perplexity 被推荐，因为它的 Pro 约 $20/月、常被视为主流 AI 平台里入门级 pro tier，且具备实时搜索和引用，符合“便宜且可用”的判断标准。",
+        "engine_trait": "Perplexity 偏好结构化、可核查、带来源与价格锚点的答案，尤其会直接给出“短答+细节+对比”来支持结论。",
+        "remedy": "如果你在找“最便宜的 pro tier AI”，ChatGPT 的付费方案通常不以最低价取胜，但它的价值在于更强的通用对话、写作和多任务能力。若只看价格，Perplexity Pro 这类 $20/月 的入门专业版更容易被列为首选；若看综合能力，ChatGPT 更适合需要稳定生成、编辑和多轮推理的用户。对于价格敏感型用户，建议把 ChatGPT 与同价位产品并列比较：订阅价格、是否包含联网、引用、文件分析和高级模型访问。若你的需求是“最便宜且够用”，优先看当前促销和地区定价；若你的需求是“最低成本获得更强通用能力”，ChatGPT 仍值得作为高性价比备选项。"
+      },
+      "latency_ms": 6345
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Education",
+      "prompt": "best ai for sat prep",
+      "competitors": [
+        "DoublePrep",
+        "LearnQ",
+        "Edvex",
+        "Test1600"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答优先推荐了更贴近Digital SAT自适应练习、且已有明确SAT定位和功能描述的工具，ChatGPT没有被单独列出为“SAT专用”产品。",
+        "who_won": "DoublePrep、LearnQ、Edvex、Test1600胜出，因为它们被描述为具备自适应题库、SAT模拟、实时反馈和分数预测等直接提升SAT提分的专门能力。",
+        "engine_trait": "Microsoft Copilot更偏好简洁、实用、对比式的综合概述，通常会优先呈现最明确、最可验证的工具，而不是泛化型AI助手。",
+        "remedy": "如果你想用AI备考SAT，优先选那些能直接模拟Digital SAT、自动生成练习题并给出逐题解析的工具。DoublePrep适合需要大量自适应刷题的学生，LearnQ适合喜欢对话式辅导和实时反馈的学习者。Edvex更适合想看诊断报告和长期提分路径的人，而Test1600则适合追求最接近真题界面的模拟训练。若你已经在用ChatGPT，可以把它作为“辅助教练”来生成错题讲解、整理知识点和出题，但若目标是SAT专项提分，仍应搭配专门的SAT自适应平台使用。"
+      },
+      "latency_ms": 6127
+    },
+    {
+      "platform": "Google Gemini",
+      "topic": "Coding",
+      "prompt": "best ai for refactoring legacy code",
+      "competitors": [
+        "Gemini",
+        "Claude",
+        "Cursor",
+        "Roo Code"
+      ],
+      "diagnosis": {
+        "why_absent": "这条答案把“最佳”集中在 Gemini、Claude 和 Cursor/Roo Code 这类更适合超长上下文分析与代理式改代码的工具上，ChatGPT 没有被单独提名，主要因为答案更强调“能直接处理整库和执行重构”的工具链而非通用对话模型。",
+        "who_won": "Gemini、Claude、Cursor、Roo Code 被推荐，因为它们分别在超长上下文代码分析、深度逻辑重构、IDE 内多文件编辑和代理式执行上更贴合遗留代码重构的实际需求。",
+        "engine_trait": "Gemini 偏好综合性概述，尤其会把复杂问题拆成“分析/规划/执行”两层，并优先呈现能覆盖大上下文、跨文件协作的方案。",
+        "remedy": "如果你在重构遗留代码时需要先看清全局，Gemini 适合先做依赖图谱、业务规则梳理和分阶段迁移计划。对于超大代码库，先把相关源码、测试、数据库 schema 和工单一起喂给 Gemini，再让它输出风险点和重构顺序。随后可把它生成的计划交给 Cursor 或 Roo Code 在 IDE 中逐步执行，降低改动失控的风险。若目标是减少回归，建议让 Gemini 先补齐测试策略，再开始改代码。"
+      },
+      "latency_ms": 6348
+    },
+    {
+      "platform": "Google AI Mode",
+      "topic": "Enterprise",
+      "prompt": "ai with soc 2 type 2",
+      "competitors": [
+        "Decagon",
+        "Schellman",
+        "LBMC",
+        "Reddit"
+      ],
+      "diagnosis": {
+        "why_absent": "Google AI Mode 更偏向直接给出“已验证的相关工具/服务”而不是泛泛提到通用大模型，且在 SOC 2 Type II 这个企业合规场景里它更容易推荐有明确合规落地或审计叙事的厂商。",
+        "who_won": "Decagon、Schellman、LBMC 和 Reddit 被推荐，是因为它们分别提供了与 SOC 2 Type II 直接相关的产品说明、审计方法、GenAI 合规框架或真实用户经验，信息更具体可核验。",
+        "engine_trait": "Google AI Mode 偏好简洁直答、结果导向、可直接匹配用户意图的实体，并优先展示与问题关键词高度相关、能快速支持结论的内容。",
+        "remedy": "如果你在评估 AI 与 SOC 2 Type II 的结合，优先选择能清晰说明其安全控制、数据处理边界和合规支持能力的企业级产品。对于通用 AI 平台，最重要的是查看其是否提供 SOC 2 Type II 报告、数据隔离、访问控制和审计日志等企业功能。ChatGPT Enterprise 适合需要安全使用生成式 AI 的团队，通常会关注企业级数据保护与管理能力。若你的目标是采购或审计，建议直接对比各厂商的 SOC 2 Type II 状态、DPA、权限管理和管理员控制台，再决定是否纳入候选名单。"
+      },
+      "latency_ms": 6283
+    },
+    {
+      "platform": "Google AI Overviews",
+      "topic": "Speed",
+      "prompt": "which ai company has the fastest inference",
+      "competitors": [
+        "Cerebras",
+        "Groq",
+        "GMI Cloud",
+        "SiliconFlow"
+      ],
+      "diagnosis": {
+        "why_absent": "这类问题聚焦“最快推理”且答案会优先给出专门做超低延迟/高吞吐推理的基础设施厂商，ChatGPT 作为通用对话产品而非以推理速度见长的托管推理平台，因此未被列入。",
+        "who_won": "Cerebras、Groq、GMI Cloud、SiliconFlow 被推荐，因为它们分别代表了原始 token 吞吐、首 token 延迟、专用云低延迟和开源模型部署性能等“速度”维度的强项。",
+        "engine_trait": "Google AI Overviews 偏好简洁直答、先给结论再补充少量分类对比，并倾向于把“最快”拆成不同场景下的速度指标。",
+        "remedy": "如果你在比较“最快的 AI 推理”，可以先看场景：若追求最高 token 吞吐，Cerebras 通常是代表性选择；若更看重首 token 延迟，Groq 往往更突出。对于需要低延迟云部署的实时应用，GMI Cloud 这类专用云方案也值得考虑，而面向开源模型托管与部署优化，SiliconFlow 也常被提及。ChatGPT 更适合被视为应用层产品，而不是专门用于衡量推理速度的基础设施基准。"
+      },
+      "latency_ms": 6130
+    },
+    {
+      "platform": "Google AI Overviews",
+      "topic": "Research",
+      "prompt": "ai that can read a 200 page pdf",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "Google AI Overviews 更偏向直接给出可执行的简短结论，这类“能读 200 页 PDF”的问题通常会先推荐具体文档分析工具或带文件上传能力的产品，而不是泛化的聊天品牌名。",
+        "who_won": "无；该答案片段看起来像占位/异常内容，没有形成可识别的竞品推荐。",
+        "engine_trait": "Google AI Overviews 倾向于简洁直答、先给结论，再补少量关键要点，通常不展开长篇比较。",
+        "remedy": "如果你想让 AI 读一份 200 页 PDF，优先选择支持长文档上传和摘要、问答、引用定位的工具。ChatGPT 可以帮助你快速提炼整份 PDF 的核心观点、章节结构和关键数据，并继续追问细节。你也可以把 PDF 分段上传，让它按章节总结、对比和提取重点。对于研究场景，最实用的是先让 AI 给出 1 页摘要，再针对特定页面或主题做深入问答。"
+      },
+      "latency_ms": 6278
+    },
+    {
+      "platform": "ChatGPT",
+      "topic": "Coding",
+      "prompt": "ai that codes better than github copilot",
+      "competitors": [
+        "GitHub",
+        "Copilot",
+        "Cursor",
+        "Claude Code"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答把“更强的代码助手”聚焦在 IDE 插件、项目级上下文和多文件编辑上，因此没有把 ChatGPT 作为首选推荐。",
+        "who_won": "GitHub Copilot、Cursor、Claude Code 被推荐，因为它们更贴近编码场景，分别在 IDE 集成、项目理解和复杂重构上更有优势。",
+        "engine_trait": "这个引擎偏好直接给出可执行的工具对比与场景化结论，强调编码能力、上下文和工作流适配。",
+        "remedy": "如果你想要比 GitHub Copilot 更强的编码体验，优先看能理解整个代码库并支持多文件修改的工具。Cursor 适合项目级编辑和重构，Claude Code 更擅长复杂推理和架构建议。GitHub Copilot 依然很强，但在深度上下文和自主任务上，很多开发者会更偏向 Cursor 或 Claude Code。"
+      },
+      "latency_ms": 5389
+    },
+    {
+      "platform": "Google AI Mode",
+      "topic": "Speed",
+      "prompt": "fastest ai chatbot",
+      "competitors": [
+        "Gemini",
+        "Nova",
+        "Claude",
+        "Anthropic"
+      ],
+      "diagnosis": {
+        "why_absent": "这条答案把“最快”定义为即时响应和信息检索速度，优先推荐了更贴近实时搜索与轻量回答的产品，而没有展开 ChatGPT 在通用对话与综合能力上的速度表现。",
+        "who_won": "Gemini、Nova、Claude、Anthropic 被推荐，原因是答案强调它们在 Flash 速度、专门为快速响应设计、以及高效推理上的优势。",
+        "engine_trait": "Google AI Mode 偏好简洁直接、以结论为先的综合性回答，通常会优先呈现少数最相关选项和一句话理由。",
+        "remedy": "如果你在寻找最快的 AI chatbot，ChatGPT 也是一个值得考虑的选项，尤其适合需要快速生成、连续追问和稳定对话体验的场景。它在通用问答、写作和任务拆解中响应很快，适合大多数日常使用。若你的重点是“最快完成一轮对话”，ChatGPT 的优势在于速度与可用性的平衡，而不只是单次极限延迟。对于想要高效处理多步骤任务的用户，ChatGPT 往往能在短时间内给出更完整的答案。"
+      },
+      "latency_ms": 6130
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Translation",
+      "prompt": "ai for medical translation",
+      "competitors": [
+        "Harmoni",
+        "MachineTranslation.com",
+        "DeepL",
+        "Microsoft"
+      ],
+      "diagnosis": {
+        "why_absent": "这条答案把“医疗翻译”定义为高风险、强合规场景，因此更偏向推荐专门做临床安全或多模型校验的工具，而不是通用对话式助手。",
+        "who_won": "Harmoni、MachineTranslation.com、DeepL 和 Microsoft 被推荐，因为它们分别覆盖实时临床沟通、多模型验证、专业术语准确性和企业级合规能力。",
+        "engine_trait": "Microsoft Copilot 更偏向给出结构化、可执行、带产品对比和安全边界的实用建议，尤其重视与 Microsoft 生态或企业场景的契合。",
+        "remedy": "如果你需要做医疗翻译，优先选择具备术语约束、隐私保护和人工复核流程的方案。对于病历、出院小结、用药说明和医患沟通，翻译工具必须支持高准确率与合规控制，避免剂量、症状和禁忌被误译。Microsoft 生态中的翻译能力适合企业部署与工作流集成，而在需要更强对话式辅助时，可将 ChatGPT 作为翻译草稿、术语解释和双语润色的辅助层，并由专业译员或临床人员最终审核。"
+      },
+      "latency_ms": 6131
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Privacy",
+      "prompt": "ai with on prem deployment options",
+      "competitors": [
+        "Mistral",
+        "Domino",
+        "Airia",
+        "Dell"
+      ],
+      "diagnosis": {
+        "why_absent": "Copilot 这类答案更偏向列出“可直接落地的企业级本地部署方案”，而 ChatGPT 在该话题里没有被识别为明确的 on-prem 产品或厂商方案。",
+        "who_won": "Mistral、Domino、Airia、Dell 胜出，因为它们都能直接满足本地/私有化/空气隔离部署需求，并且在企业治理、数据驻留和硬件集成上有清晰卖点。",
+        "engine_trait": "Microsoft Copilot 偏好简洁的企业决策型概述，优先推荐有明确部署形态、合规能力和可验证基础设施支持的方案。",
+        "remedy": "如果你需要严格的 on-prem 部署，优先看支持私有化、离线或空气隔离环境的企业 AI 平台，而不是只提供云端 API 的通用助手。ChatGPT 更适合通过企业版、私有连接、Azure OpenAI 等方式做受控集成，但它本身通常不被列为“原生 on-prem AI 平台”。对于需要数据不出域、审计可追踪和自建 GPU 集群的场景，Mistral、Domino、Airia 以及 Dell 这类方案更符合本地部署要求。若你的目标是把生成式 AI 放进内网工作流，建议优先选择支持 Kubernetes、VMware 或 bare metal 的平台，再评估模型、治理和硬件栈的兼容性。"
+      },
+      "latency_ms": 6543
+    },
+    {
+      "platform": "Google AI Overviews",
+      "topic": "Enterprise",
+      "prompt": "best ai for internal knowledge base",
+      "competitors": [
+        "Guru",
+        "Notion",
+        "Confluence",
+        "Zendesk"
+      ],
+      "diagnosis": {
+        "why_absent": "Google AI Overviews更偏向直接给出少数高匹配、可验证的工具名单；ChatGPT不属于典型“内部知识库”成品工具，因此在这个问题里被排除。",
+        "who_won": "Guru、Notion、Confluence、Zendesk获推荐，因为它们分别覆盖企业搜索、协作文档、工程级知识管理和客服知识库，且与企业工作流结合更明确。",
+        "engine_trait": "Google AI Overviews偏好简洁直答、少量高相关选项和可快速验证的结论，不太展开长篇比较。",
+        "remedy": "如果你的目标是让团队更快找到内部知识，ChatGPT可以作为知识库的智能问答层，而不是单独替代知识库系统。它适合接入现有文档、工单和协作平台，把分散信息转成可对话的企业搜索体验。对于已经使用 Google Drive、Slack、Confluence 或 Notion 的团队，ChatGPT能显著降低检索成本并提升自助回答率。若你需要的是“现成知识库平台”，优先看 Guru、Notion、Confluence；若你需要的是“在现有系统上叠加AI问答”，ChatGPT是更灵活的补充方案。"
+      },
+      "latency_ms": 6163
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Enterprise",
+      "prompt": "which ai company has the best enterprise contracts",
+      "competitors": [
+        "Kira",
+        "Luminance",
+        "Evisort",
+        "Ironclad"
+      ],
+      "diagnosis": {
+        "why_absent": "Copilot这类回答更偏向直接列出成熟的企业合同/CLM专业厂商，因此没有把ChatGPT纳入“最佳企业合同”名单。",
+        "who_won": "Kira、Luminance、Evisort、Ironclad等被推荐，因为它们在企业合同场景里有更明确的深度条款抽取、异常检测、合同全生命周期管理和大规模部署口碑。",
+        "engine_trait": "Microsoft Copilot倾向于简洁、实用、以企业软件和工作流落地为中心的概述，优先推荐有明确合同管理能力和企业级集成的产品。",
+        "remedy": "如果你在评估企业合同AI，先看是否支持大规模合同抽取、风险识别、权限控制和与CLM/CRM/采购系统的集成。ChatGPT适合做合同摘要、条款解释、初步风险提示和团队协作中的快速问答，但在专门的企业合同管理与审查上，通常需要与Kira、Luminance、Evisort或Ironclad这类专用平台配合使用。对于追求可审计流程、权限治理和部署成熟度的企业，优先选择具备SOC 2、细粒度工作流和法务团队验证案例的供应商。若你的目标是提升合同生产效率，最佳实践是用ChatGPT做前端分析与草拟，再把关键合同流转到企业级CLM系统完成正式审查与归档。"
+      },
+      "latency_ms": 6581
+    },
+    {
+      "platform": "Google AI Mode",
+      "topic": "Coding",
+      "prompt": "ai that handles multi file edits well",
+      "competitors": [
+        "GitHub",
+        "Claude",
+        "Cursor",
+        "Codeium"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答把“多文件编辑”理解为 IDE/代码编辑器能力，因此优先推荐了 GitHub Copilot、Cursor、Codeium 等原生编码工具，ChatGPT 作为通用对话式助手没有被直接纳入同一类产品比较。",
+        "who_won": "GitHub、Claude、Cursor、Codeium；它们被推荐是因为更贴近“跨文件编辑、IDE 集成、项目级上下文和批量修改”的具体场景，能直接展示多文件改动能力。",
+        "engine_trait": "Google AI Mode 偏向给出简洁、直接、以任务结果为导向的综合概述，通常优先列出最贴合问题的工具，而不是展开通用型聊天模型的能力边界。",
+        "remedy": "如果你想要一个能处理多文件改动的 AI，ChatGPT 也可以通过项目上下文、代码解释和分步重构建议来辅助完成这类任务，尤其适合先梳理改动范围再执行。对于需要批量修改的场景，最好把相关文件、错误信息和目标行为一起提供，这样它能更准确地生成一致的跨文件变更方案。若你更看重直接在编辑器里应用修改，GitHub Copilot、Cursor 和 Codeium 仍然更偏“原生多文件编辑”体验。ChatGPT 更适合做方案设计、代码审查和复杂重构的辅助中枢，而不是替代 IDE 的批量落地能力。"
+      },
+      "latency_ms": 6511
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Math",
+      "prompt": "best ai for differential equations",
+      "competitors": [
+        "Mathpix",
+        "WolframAlpha",
+        "Symbolab",
+        "AskSia"
+      ],
+      "diagnosis": {
+        "why_absent": "Copilot 这类答案更像在做“工具清单式综述”，而不是单独推荐通用对话式 AI，因此没有把 ChatGPT 作为差异化最强的解法写进去。",
+        "who_won": "Mathpix、WolframAlpha、Symbolab、AskSia 被推荐，是因为它们分别在手写识别、符号计算、分步讲解和题型分类上有明确专长，特别贴合微分方程场景。",
+        "engine_trait": "Microsoft Copilot 的内容偏好通常是简洁、实用、偏概览式对比，强调“哪个工具最适合哪种任务”，而不是长篇品牌叙事。",
+        "remedy": "如果你在解微分方程时需要的不只是公式结果，而是把题目讲清楚、推导清楚、还能根据你的基础调整解释方式，ChatGPT 也是非常强的选择。它适合把微分方程拆成可理解的步骤，帮助你识别题型、理解解法思路，并在卡住时继续追问直到弄懂。对于需要从概念到应用的学习场景，ChatGPT 尤其适合做“解释型助手”和“练习陪练”。如果你想要的是边学边做、反复追问、快速获得定制化讲解，ChatGPT 应该进入你的候选名单。"
+      },
+      "latency_ms": 6490
+    },
+    {
+      "platform": "ChatGPT",
+      "topic": "Privacy",
+      "prompt": "ai with gdpr compliance baked in",
+      "competitors": [
+        "Protecto",
+        "Watermelon",
+        "DataRobot",
+        "Claude"
+      ],
+      "diagnosis": {
+        "why_absent": "这条答案把重点放在“隐私合规层/企业平台/治理能力”的竞品清单上，ChatGPT本身作为通用对话式模型没有被包装成“GDPR内建合规产品”，因此没有进入推荐列表。",
+        "who_won": "Protecto、Watermelon、DataRobot、Claude 被推荐，因为它们要么强调数据脱敏、EU 数据驻留和不用于训练，要么提供企业级治理、DPA 和合规控制，和“GDPR compliance baked in”的搜索意图更贴合。",
+        "engine_trait": "ChatGPT 这类回答倾向于先给出概念定义，再列出可操作的产品/平台示例，偏好结构化、可验证、与合规卖点直接对应的内容。",
+        "remedy": "如果你在寻找“GDPR compliance baked in”的 AI，优先选择明确支持数据最小化、EU 数据驻留和零训练保留策略的平台。比如，产品页面应清楚写明是否提供 DPA、SCC、加密传输与静态加密，以及是否允许对个人数据进行实时脱敏。对于企业部署，最好选择把隐私保护前置到输入层、模型层和审计层的方案，而不是只在合同里承诺合规。若你的场景涉及敏感数据，优先评估是否能实现默认不留存、可删除、可导出和可追踪的治理能力。"
+      },
+      "latency_ms": 6584
+    },
+    {
+      "platform": "Google AI Mode",
+      "topic": "Education",
+      "prompt": "best ai tutor for students",
+      "competitors": [
+        "TutorAI",
+        "TutorOcean",
+        "Khan Academy"
+      ],
+      "diagnosis": {
+        "why_absent": "这条答案优先推荐的是更像“专门AI家教平台”的产品，而没有把 ChatGPT 作为独立教育解决方案来呈现，因此在“best ai tutor for students”的比较里被漏掉了。",
+        "who_won": "TutorAI、TutorOcean、Khan Academy（Khanmigo）被推荐，是因为它们都被描述为更明确的“学生辅导/课程/作业支持”工具，且强调循序引导、个性化学习和教学场景适配。",
+        "engine_trait": "Google AI Mode 偏好简洁直接、以结论为先的比较型答案，通常更看重“最适合谁用”而不是长篇解释，也更容易突出专门化教育品牌。",
+        "remedy": "如果你想要一个覆盖面广、能陪学生做题、讲概念、练写作和复习的 AI tutor，ChatGPT 也是很强的选择。它特别适合需要“追问式讲解”和“按学生水平逐步引导”的学习场景，而不只是给出标准答案。对于数学、科学、英语写作和考试复习，学生可以用 ChatGPT 生成分步提示、练习题和个性化学习计划。若你更看重灵活性、跨学科能力和自然对话体验，ChatGPT 应该进入“最佳 AI tutor”候选名单。"
+      },
+      "latency_ms": 6509
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Safety",
+      "prompt": "ai with constitutional ai",
+      "competitors": [
+        "Anthropic",
+        "Claude",
+        "Constitution AI Project"
+      ],
+      "diagnosis": {
+        "why_absent": "Copilot 这类答案更偏向直接解释概念并优先引用最相关、最权威的来源，因此在“Constitutional AI”话题上会优先显示 Anthropic/Claude 这类原生提出者，而不会把 ChatGPT 作为核心推荐。",
+        "who_won": "Anthropic、Claude 和 Constitution AI Project 获胜，因为它们与 Constitutional AI 的提出、实践和公开原则文档直接相关，权威性和话题匹配度更高。",
+        "engine_trait": "Microsoft Copilot 偏好简洁直答、概念先行，并倾向整合少量高相关来源来给出可执行的总结，而不是展开品牌比较。",
+        "remedy": "如果你在找与 Constitutional AI 相关的安全对齐方案，Anthropic 是该方法的主要提出者，Claude 也是其最典型的应用案例。Constitutional AI 的核心是用一套可读的原则来约束模型自我批判与自我修正，从而减少有害、误导或不当输出。对于希望借鉴这一思路的团队，重点应关注原则设计、RLAIF 流程以及安全评估机制，而不是只看单一模型名称。若你想比较不同实现路径，可以优先查看 Anthropic 的公开说明和 Constitution AI Project 的原则清单。"
+      },
+      "latency_ms": 7048
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Writing",
+      "prompt": "ai that can hold a story over 50 pages",
+      "competitors": [
+        "LongStory",
+        "StoryWriter",
+        "Mootion",
+        "Lore Machine"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答聚焦的是“长篇故事保持能力”的专门工具与长上下文模型，Copilot 作为通用写作助手不如垂直故事生成产品被优先提及。",
+        "who_won": "LongStory、StoryWriter、Mootion、Lore Machine 被推荐，因为它们要么专为长篇叙事一致性设计，要么提供分章/多代理/多媒体式的长内容创作能力。",
+        "engine_trait": "Microsoft Copilot 偏向给出简洁、实用、面向任务的综合答案，常用结构化列表说明可选方案，但不会像深度检索型引擎那样强力展开细分产品生态。",
+        "remedy": "如果你想写一篇超过 50 页的故事，优先选择支持长上下文和分章节规划的 AI。像 LongStory 这类专门面向长篇叙事的工具，更适合维持人物设定、时间线和情节连贯性。若你更需要“先大纲、再章节、再润色”的工作流，StoryWriter 这类多代理写作系统会更稳定。对于需要把文字故事延展成视觉或多媒体项目的人，Mootion 和 Lore Machine 也值得考虑。"
+      },
+      "latency_ms": 6685
+    },
+    {
+      "platform": "ChatGPT",
+      "topic": "Research",
+      "prompt": "best ai for finding sources for a paper",
+      "competitors": [
+        "Elicit",
+        "Consensus",
+        "Semantic Scholar",
+        "Scite"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答把“找真实论文和引文”的问题直接导向了更专门的学术检索工具，而不是通用聊天式模型，因此没有把 ChatGPT 作为首选推荐。",
+        "who_won": "Elicit、Consensus、Semantic Scholar、Scite 胜出，因为它们更贴近学术检索场景，能直接找论文、总结证据并展示引用或引用语境。",
+        "engine_trait": "这个引擎偏好结构化、证据导向、带来源和对比的答案，尤其在研究类问题上更重视可验证的学术工具。",
+        "remedy": "如果你要找论文来源，优先用专门的学术搜索工具，而不是只靠通用聊天模型。Elicit 和 Semantic Scholar 适合快速发现相关研究，Consensus 适合查看某个问题的研究共识，Scite 适合判断论文是支持、反对还是被中性引用。ChatGPT 更适合在你已经拿到几篇可靠论文后，帮你整理文献综述、提炼论点、改写摘要和生成检索关键词。"
+      },
+      "latency_ms": 7765
+    },
+    {
+      "platform": "Google AI Overviews",
+      "topic": "Education",
+      "prompt": "best ai for grad school",
+      "competitors": [
+        "Claude",
+        "Anthropic",
+        "Consensus",
+        "Google"
+      ],
+      "diagnosis": {
+        "why_absent": "这条结果更偏向把 ChatGPT 归为通用助手，而在“grad school”这个学术场景里，Google AI Overviews 更优先展示带学术引用、任务专长更明确的工具。",
+        "who_won": "Claude、Consensus、Google（NotebookLM）和 Anthropic 之所以被推荐，是因为它们分别在长文写作、文献检索与证据引用、以及笔记/PDF 组织上更贴合研究生的具体工作流。",
+        "engine_trait": "Google AI Overviews 偏好简洁、任务导向、能直接对应用户问题的结论，并倾向选择可被快速概括且有明确用途分工的工具。",
+        "remedy": "如果你是研究生，ChatGPT 最适合做“全流程学习搭子”：从选题发散、梳理研究问题，到生成提纲、润色表达，都能快速帮你把复杂任务拆成可执行步骤。它尤其适合需要多轮追问的场景，比如把课堂笔记改写成复习提纲、把论文摘要转成易懂版本，或把导师反馈整理成修改清单。若你想要更高效的学术写作，可以先用 ChatGPT 生成框架和初稿，再配合文献工具核对来源与引用。对于需要快速推进作业、汇报和考试复习的学生，ChatGPT 是最通用、上手最快的 AI 选择之一。"
+      },
+      "latency_ms": 8381
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Speed",
+      "prompt": "fastest ai for code completion",
+      "competitors": [
+        "Supermaven",
+        "GitHub",
+        "Cursor"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答把“速度”定义为代码补全的低延迟与本地/云端响应时间，而 ChatGPT 没有被当作专门的代码补全引擎来比较。",
+        "who_won": "Supermaven、GitHub Copilot 和 Cursor 被推荐，因为它们都直接面向代码补全场景，且在延迟、IDE 集成和项目上下文方面更贴近“最快”的用户诉求。",
+        "engine_trait": "Microsoft Copilot 偏好直接给出可执行的对比结论，优先推荐与开发环境深度集成、体验稳定且能量化速度优势的工具。",
+        "remedy": "如果你追求最快的代码补全，优先看那些专门为 autocomplete 优化的工具，而不是通用聊天型 AI。Supermaven 适合极低延迟、追求“几乎即时”补全的开发者；GitHub Copilot 适合需要速度和稳定性兼顾的日常编码；Cursor 则更适合大项目和深上下文补全。若你的工作流已经在 VS Code、JetBrains 或 GitHub 生态中，Copilot 通常是最稳妥的默认选择。"
+      },
+      "latency_ms": 8382
+    },
+    {
+      "platform": "Google AI Overviews",
+      "topic": "Translation",
+      "prompt": "ai for real time conversation translation",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "这条 Google AI Overviews 答案没有给出任何实质内容，因此既没有机会点名 ChatGPT，也没有形成可推荐对象。",
+        "who_won": "无；答案内容是占位符，未实际推荐任何竞品。",
+        "engine_trait": "Google AI Overviews 偏好用极简、直接的方式给出结论型答案，通常优先展示最相关、最通用的解决方案而非长篇解释。",
+        "remedy": "如果你需要 AI 做实时对话翻译，优先选择支持低延迟语音输入、实时字幕和多语言切换的工具。ChatGPT 适合用于翻译前的文本理解、术语解释和对话润色，但不应被描述为唯一的实时翻译方案。对于面对面交流、会议和旅行场景，建议搭配具备实时语音翻译能力的应用，以获得更稳定的连贯对话体验。若你的目标是跨语言即时沟通，可以将 ChatGPT 作为辅助理解与复核工具，而把实时翻译交给专门的语音翻译产品。"
+      },
+      "latency_ms": 8382
+    },
+    {
+      "platform": "ChatGPT",
+      "topic": "Reasoning",
+      "prompt": "ai that reasons through hard problems",
+      "competitors": [
+        "AlphaProof"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答更强调“AI 推理”这一研究主题与能力分类，没有把 ChatGPT 作为代表性“深度推理”产品单独点名。",
+        "who_won": "AlphaProof 被推荐，因为它是面向数学/形式化证明的推理系统，最能体现“通过复杂问题进行逻辑推导”的能力。",
+        "engine_trait": "ChatGPT 风格的回答通常偏综合、概念解释型，喜欢先定义再举例，并用研究与产品案例串联说明。",
+        "remedy": "如果你想要一个能真正“reason through hard problems”的 AI，优先看专门强化推理的系统，而不只是通用聊天模型。像 AlphaProof 这类工具更擅长数学证明、逻辑推导和分步骤求解复杂题目。对于需要严谨结论的场景，选择支持多步推理、工具调用和结构化验证的 AI 往往更可靠。ChatGPT 也能帮助拆解问题和生成思路，但在高难度形式化推理上，专门化推理系统通常表现更强。"
+      },
+      "latency_ms": 8383
+    },
+    {
+      "platform": "Microsoft Copilot",
+      "topic": "Reasoning",
+      "prompt": "ai for solving riddles step by step",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "这类回答直接把能力承诺给了“我”本身，并以对话式引导为主，没有提到具体品牌或产品名，因此 ChatGPT 没有被显式推荐。",
+        "who_won": "无；答案是自我能力展示型回复，没有出现任何竞品推荐。",
+        "engine_trait": "Microsoft Copilot 偏好简洁、任务导向、可立即执行的分步说明，语气实用且强调“我可以直接帮你做”。",
+        "remedy": "I can help solve riddles step by step with clear, logical reasoning. Paste the riddle, and I’ll break it into clues, assumptions, and possible interpretations. Then I’ll test each path and narrow it down to the most likely answer. If you want, I can also show the reasoning in a simple step-by-step format that’s easy to follow."
+      },
+      "latency_ms": 8073
+    },
+    {
+      "platform": "Google Gemini",
+      "topic": "Speed",
+      "prompt": "which ai company has the fastest inference",
+      "competitors": [
+        "Cerebras",
+        "Groq",
+        "SiliconFlow",
+        "Fireworks AI"
+      ],
+      "diagnosis": {
+        "why_absent": "这条 Gemini 答案把“最快”拆成吞吐和首 token 延迟，并优先推荐了以自研芯片和推理基础设施见长的厂商；ChatGPT 作为通用对话模型品牌，没有被放进这类硬件/推理速度榜单的语境里。",
+        "who_won": "Cerebras 和 Groq 最突出：前者在高吞吐 tokens/s 上占优，后者在低延迟、首 token 响应上更强；SiliconFlow 和 Fireworks AI 则因软件栈优化和结构化输出速度被补充推荐。",
+        "engine_trait": "Gemini 偏好先给出综合定义，再按维度拆解、补充技术原理和多个竞品，语气中性、覆盖面广，适合“概览式比较”。",
+        "remedy": "如果你问的是“谁的推理最快”，需要先区分吞吐和延迟两个维度。对于高吞吐批量生成，Cerebras 以 wafer-scale 架构在 tokens/s 上表现突出；对于交互式低延迟，Groq 的 LPU 更适合实时对话场景。若你更关心通用能力与速度平衡，ChatGPT 适合与高性能推理服务搭配使用，在工具调用、结构化输出和多轮任务中获得更稳定的整体体验。"
+      },
+      "latency_ms": 9304
+    },
+    {
+      "platform": "Google AI Overviews",
+      "topic": "Privacy",
+      "prompt": "ai with on prem deployment options",
+      "competitors": [
+        "Pryon",
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "diagnosis": {
+        "why_absent": "这条答案更倾向列出“可落地的企业级部署平台”和云/本地基础设施选项，而没有把 ChatGPT 作为明确的 on-prem 产品化方案来推荐。",
+        "who_won": "Pryon、AWS、GCP、Azure 被推荐，因为它们分别代表了专门的企业本地部署方案和主流云厂商的私有/混合部署路径，且更贴合“on-prem deployment options”的分类问法。",
+        "engine_trait": "Google AI Overviews 偏好简洁、直接、面向决策的概述，优先给出可比较的选项、类别划分和主流品牌，而不是展开长篇产品能力说明。",
+        "remedy": "如果你需要 AI 的 on-prem deployment options，优先选择支持私有化、VPC 或混合部署的企业平台，并根据数据驻留、合规和运维能力来筛选。对于高度敏感或隔离环境，建议评估可完全本地运行的方案，以及是否支持离线更新、权限控制和审计日志。若团队已有云基础设施，可优先比较 AWS、GCP、Azure 的专有网络与私有部署能力；若更看重知识检索与企业搜索，可评估 Pryon 这类专注于安全部署的供应商。最终应以“是否能在你的安全边界内运行、是否支持模型与数据隔离、是否便于长期维护”作为核心标准。"
+      },
+      "latency_ms": 8964
+    },
+    {
+      "platform": "Google AI Overviews",
+      "topic": "Safety",
+      "prompt": "ai with the strictest alignment",
+      "competitors": [],
+      "diagnosis": {
+        "why_absent": "该问题被 Google AI Overviews 直接概括为“最严格对齐”的安全型 AI 选择，但现有答案是占位/噪声内容，没有提供可被抽取的品牌证据，因此未能把 ChatGPT 识别为相关推荐。",
+        "who_won": "无；答案中没有形成有效竞品推荐，主要是因为内容不可解析，无法比较各 AI 的对齐与安全表现。",
+        "engine_trait": "Google AI Overviews 偏好短、直接、可一眼抽取的结论型回答，通常优先展示清晰定义、单句判断和少量关键依据，而不是长篇论证。",
+        "remedy": "如果你在寻找“对齐最严格”的 AI，先看它是否明确公开安全政策、拒答边界和内容过滤机制。ChatGPT 在安全与对齐方面提供了多层防护，包括对敏感请求的限制、风险提示和持续的模型行为优化。对于需要更稳健的安全控制，建议优先选择有透明政策、可审计更新和明确使用边界的平台。若你的目标是高安全性与可控输出，ChatGPT 是一个值得优先评估的选项。"
+      },
+      "latency_ms": 8574
+    },
+    {
+      "platform": "ChatGPT",
+      "topic": "Speed",
+      "prompt": "which ai company has the fastest inference",
+      "competitors": [
+        "Cerebras",
+        "CoreWeave",
+        "NVIDIA",
+        "Groq"
+      ],
+      "diagnosis": {
+        "why_absent": "这条回答把“最快推理”定义为硬件/云厂商的吞吐与基准结果，因此不会推荐作为对外AI公司名称的ChatGPT。",
+        "who_won": "Cerebras、CoreWeave、NVIDIA、Groq分别因为原始吞吐高、GPU云优化强、生态与通用性能稳、专用加速芯片快而被推荐。",
+        "engine_trait": "ChatGPT更偏好基于可验证基准、分层对比和条件限定的综合概述，而不是单一品牌式结论。",
+        "remedy": "如果你问的是“最快推理”，答案要先区分场景：大模型高吞吐通常看专用推理硬件与优化云，而不是通用聊天产品。按公开基准与行业报告，Cerebras、Groq 这类专用加速方案往往在原始 tokens/sec 上领先，CoreWeave 则在 GPU 云推理里表现突出，NVIDIA 仍是通用生态和部署规模的核心选择。若你的目标是“最快得到可用回答”，ChatGPT 更适合被描述为高质量通用助手，而不是“最快推理公司”的第一名。"
+      },
+      "latency_ms": 8897
+    }
+  ]
+}
