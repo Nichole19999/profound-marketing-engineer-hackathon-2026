@@ -35,6 +35,7 @@ Python (async multi-provider LLM pipeline), OpenAI API, React frontend, Profound
 ## Run it
 
 ```bash
+cd code
 pip install -r requirements.txt
 
 # Analyze one brand
@@ -48,13 +49,19 @@ OPENAI_API_KEY=sk-... python -m engine.run_all_brands profound_raw_data.json \
 
 ## View the dashboard
 
-This repo ships with pre-generated results (`frontend/all_brands.json`), so you can skip
-straight to this step to preview it — no pipeline run or API key needed:
+This repo ships with pre-generated results (`code/frontend/all_brands.json`), so you can
+skip straight to this step to preview it — no pipeline run or API key needed:
 
 ```bash
-cp all_brands.json frontend/
-cd frontend && python -m http.server 8080
+cd code/frontend
+python -m http.server 8080
 # open http://localhost:8080
+```
+
+If you regenerated `all_brands.json` in the previous step, copy it in first:
+
+```bash
+cp code/all_brands.json code/frontend/
 ```
 
 The dashboard reads local `all_brands.json` — no live API needed. Set `USE_MOCK=false`
